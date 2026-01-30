@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_marginBottom="12dp"
+    android:background="@android:color/white">
+
+    <!-- ========================= -->
+    <!-- Top Row: Order ID & Status -->
+    <!-- ========================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Order ID -->
+        <TextView
+            android:id="@+id/tvOrderId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="#FQ1001"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="#111827" />
+
+        <!-- Order Status -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Completed"
+            android:textSize="12sp"
+            android:textColor="#16A34A" />
+    </LinearLayout>
+
+    <!-- ========================= -->
+    <!-- Cafe Name -->
+    <!-- ========================= -->
+    <TextView
+        android:id="@+id/tvCafe"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FSKM Cafe"
+        android:textSize="14sp"
+        android:textColor="#374151"
+        android:layout_marginTop="4dp" />
+
+    <!-- ========================= -->
+    <!-- Order Items & Total -->
+    <!-- ========================= -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <!-- Food Image (Preview) -->
+        <ImageView
+            android:id="@+id/imgFood"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:src="@drawable/sample_food"
+            android:scaleType="centerCrop"
+            android:contentDescription="Food image" />
+
+        <!-- Food Names & Total Price -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="8dp">
+
+            <!-- Food list -->
+            <TextView
+                android:id="@+id/tvFoods"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Nasi Goreng, Chicken Burger"
+                android:textSize="14sp"
+                android:textColor="#111827"
+                android:maxLines="3"
+                android:ellipsize="end" />
+
+            <!-- Order total -->
+            <TextView
+                android:id="@+id/tvTotal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="RM 11.50"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#111827"
+                android:layout_marginTop="2dp" />
+        </LinearLayout>
+
+        <!-- Receipt Button -->
+        <Button
+            android:id="@+id/btnReceipt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Receipt"
+            android:textAllCaps="false"
+            android:backgroundTint="#1E3A8A"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+
+</LinearLayout>

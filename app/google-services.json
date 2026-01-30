@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "872199115030",
+    "project_id": "foodq-c1f90",
+    "storage_bucket": "foodq-c1f90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:872199115030:android:22e37f7600ac208ba34037",
+        "android_client_info": {
+          "package_name": "com.foodq.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPIiHOEdqS3AMSVo5SHXA1LR-TBaKkGKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

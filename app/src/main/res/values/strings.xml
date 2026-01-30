@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FoodQ</string>
+    <string name="open_drawer">Open</string>
+    <string name="close_drawer">Close</string>
+
+    <string name="food_image">Food image</string>
+    <string name="food_name">Food Name</string>
+    <string name="remove">Remove</string>
+
+
+</resources>
